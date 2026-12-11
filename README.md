@@ -37,8 +37,6 @@ Therefore, both CPU and GPU environments can be used. For model training, especi
 
 The main dependencies detected from the project source code and current development environment are:
 
-The following versions were inspected in the current development environment; they are not a clean-install lockfile, and the complete training/testing workflow has not been rerun to validate this combination.
-
 | Package | Installed version | Purpose |
 |---|---:|---|
 | `torch` | 2.4.1 | Neural-network training and inference |
