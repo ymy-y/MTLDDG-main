@@ -143,7 +143,7 @@ Depending on the experiment, model performance is evaluated with metrics includi
 - Pearson correlation coefficient (PCC);
 - Spearman rank correlation coefficient.
 
-Prediction figures generally compare measured and predicted ΔΔG values and may include a 1:1 reference line and fitted regression line.
+Prediction figures generally compare measured and predicted ΔΔG values and include a 1:1 reference line and fitted regression line.
 
 ## Data and paths
 
@@ -174,4 +174,3 @@ This project is distributed under the MIT License. See `LICENSE` for the full li
 
 ## Citation
 
-If this repository accompanies a research paper, thesis, or other publication, add the final bibliographic citation here once the publication information is available.
